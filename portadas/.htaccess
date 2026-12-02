@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(?!cover[0-5]\.svg$).*$">
+Require all denied
+</FilesMatch>

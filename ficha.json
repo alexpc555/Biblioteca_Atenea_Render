@@ -1,0 +1,15 @@
+{
+  "alias": "Desarrollador en Puebla",
+  "proyecto": "Biblioteca Digital Atenea",
+  "descripcion": "Catálogo bibliotecario con cuentas de administrador y lector, gestión de libros, documentos PDF y préstamos.",
+  "tecnologias": [
+    "PHP",
+    "SQLite",
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "JSON",
+    "Docker",
+    "Render"
+  ]
+}
